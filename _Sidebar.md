@@ -2,4 +2,4 @@
 * [Languages](https://github.com/infoveinx/infoveinx.github.io/wiki/Languages)
     * [Python](https://github.com/infoveinx/infoveinx.github.io/wiki/Python)
 * [Tools](https://github.com/infoveinx/infoveinx.github.io/wiki/Tools)
-    * Visual Studio Code
+    * [Visual Studio Code](https://github.com/infoveinx/infoveinx.github.io/wiki/Visual-Studio-Code)
