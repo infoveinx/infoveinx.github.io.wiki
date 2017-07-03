@@ -19,6 +19,16 @@ source /usr/local/bin/virtualenvwrapper.sh
 ```
 4. source ~/.bashrc
 
+**Create environment**
+```
+mkvirtualenv virtualenv_name
+```
+**Activate virtualenv** Tab completion works for this
+```
+workon virtualenv_name
+```
+Exit environment uses standard **deactivate** command.
+
 ### Pip Configuration
 Ubuntu 17.04
 
