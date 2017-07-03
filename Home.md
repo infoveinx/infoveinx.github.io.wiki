@@ -1,1 +1,1 @@
-Welcome to the infoveinx.github.io wiki!
+* [Languages](https://github.com/infoveinx/infoveinx.github.io/wiki/Languages)
