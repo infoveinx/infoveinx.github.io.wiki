@@ -1,5 +1,5 @@
 ## Windows Software Repository
-_As of v2016.11.5_
+Written as of _v2016.11.5_.  There are around 240 packages in default repository as of July 2017.
 
 Original documentation can be found at [https://docs.saltstack.com/en/latest/topics/windows/windows-package-manager.html](https://docs.saltstack.com/en/latest/topics/windows/windows-package-manager.html)
 
