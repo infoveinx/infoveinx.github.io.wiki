@@ -1,5 +1,6 @@
 # Python3
 ## Virtual Environments
+### Standard method
 Ubuntu 17.04
 
 1. sudo apt-get install python3-venv
@@ -7,8 +8,9 @@ Ubuntu 17.04
 3. python3 -m venv ~/Envs/your_environment
 4. source ~/Envs/your_environment/bin/activate
 
-### Virtualenvwrapper
+### Virtualenvwrapper method
 Ubuntu 17.04
+
 1. sudo apt-get install python3-pip
 2. sudo -H pip3 install virtualenvwrapper
 3. Add the following to ~/.bashrc and save
