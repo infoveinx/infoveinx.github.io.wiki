@@ -6,7 +6,10 @@ All steps done on both master and nodes unless noted otherwise.
 ```
 $ sudo apt-get autoremove --purge docker-engine 
 $ sudo apt-get update && sudo apt-get ugprade
-$ Change hostname in /boot/device-init.yaml
+```
+
+Change hostname in **/boot/device-init.yaml**
+```
 $ reboot
 $ sudo apt-get install docker-engine=1.12.6-0~raspbian-jessie
 ```
