@@ -1,4 +1,5 @@
-# USB Device Example
+# Linux Unified Key Setup (LUKS)
+## Example USB Device
 ### Setup
 1. Use fdisk or parted to create a primary partition on device. (**fdisk /dev/sdX** or **parted /dev/sdX**)
 2. **cryptsetup luksFormat /dev/sdX1** (provide passphrase to use to encrypt and decrypt)
